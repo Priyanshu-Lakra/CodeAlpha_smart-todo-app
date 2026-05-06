@@ -8,6 +8,8 @@ body{
   font-family:Arial,sans-serif;
 }
 
+/* LIGHT MODE */
+
 .app{
   min-height:100vh;
   display:flex;
@@ -15,34 +17,19 @@ body{
   align-items:center;
   background:linear-gradient(
     135deg,
-    #0f172a,
-    #1e293b
+    #f8fafc,
+    #dbeafe
   );
   padding:20px;
-}
-
-.dark{
-  background:linear-gradient(
-    135deg,
-    #020617,
-    #111827
-  );
 }
 
 .todo-container{
   width:100%;
   max-width:700px;
-  background:rgba(255,255,255,0.08);
-  backdrop-filter:blur(18px);
-  border:1px solid rgba(255,255,255,0.1);
+  background:white;
   border-radius:28px;
   padding:30px;
-  box-shadow:0 10px 40px rgba(0,0,0,0.3);
-}
-
-.dark .todo-container{
-  background:rgba(17,24,39,0.9);
-  color:white;
+  box-shadow:0 10px 40px rgba(0,0,0,0.1);
 }
 
 .header{
@@ -55,7 +42,7 @@ body{
 .header h1{
   font-size:3rem;
   font-weight:bold;
-  color:white;
+  color:#111827;
 }
 
 .theme-btn{
@@ -79,7 +66,7 @@ body{
 }
 
 .card{
-  background:rgba(255,255,255,0.08);
+  background:#f1f5f9;
   border-radius:20px;
   padding:22px;
   text-align:center;
@@ -87,12 +74,12 @@ body{
 
 .card h3{
   margin-bottom:12px;
-  color:white;
+  color:#111827;
 }
 
 .card p{
   font-size:32px;
-  color:#818cf8;
+  color:#6366f1;
   font-weight:bold;
 }
 
@@ -104,12 +91,12 @@ body{
   border-radius:16px;
   font-size:16px;
   outline:none;
-  background:rgba(255,255,255,0.1);
-  color:white;
+  background:#f1f5f9;
+  color:black;
 }
 
 .input::placeholder{
-  color:#cbd5e1;
+  color:#64748b;
 }
 
 .input option{
@@ -129,6 +116,7 @@ body{
   border-radius:16px;
   cursor:pointer;
   margin-bottom:20px;
+  font-size:16px;
 }
 
 .filter-buttons{
@@ -153,13 +141,12 @@ body{
 
 .progress-text{
   margin-bottom:12px;
-  color:white;
 }
 
 .progress-bar{
   width:100%;
   height:14px;
-  background:#334155;
+  background:#cbd5e1;
   border-radius:20px;
   overflow:hidden;
 }
@@ -179,7 +166,7 @@ body{
 }
 
 .task{
-  background:rgba(255,255,255,0.1);
+  background:#f8fafc;
   padding:18px;
   border-radius:18px;
   margin-bottom:16px;
@@ -198,7 +185,7 @@ body{
 .task-info span{
   font-size:20px;
   font-weight:bold;
-  color:white;
+  color:#111827;
 }
 
 .completed span{
@@ -207,7 +194,7 @@ body{
 }
 
 .task-info small{
-  color:#e2e8f0;
+  color:#475569;
 }
 
 .priority.High{
@@ -260,17 +247,17 @@ body{
 .empty-state{
   text-align:center;
   padding:50px 20px;
-  background:rgba(255,255,255,0.08);
+  background:#f1f5f9;
   border-radius:20px;
 }
 
 .empty-state h2{
-  color:white;
+  color:#111827;
   margin-bottom:10px;
 }
 
 .empty-state p{
-  color:#cbd5e1;
+  color:#64748b;
 }
 
 .danger{
@@ -293,6 +280,72 @@ body{
   font-weight:bold;
 }
 
+/* DARK MODE */
+
+.dark{
+  background:linear-gradient(
+    135deg,
+    #020617,
+    #111827
+  );
+}
+
+.dark .todo-container{
+  background:#1e293b;
+  color:white;
+}
+
+.dark .header h1{
+  color:white;
+}
+
+.dark .card{
+  background:#334155;
+}
+
+.dark .card h3{
+  color:white;
+}
+
+.dark .input{
+  background:#334155;
+  color:white;
+}
+
+.dark .input::placeholder{
+  color:#cbd5e1;
+}
+
+.dark .task{
+  background:#334155;
+}
+
+.dark .task-info span{
+  color:white;
+}
+
+.dark .task-info small{
+  color:#e2e8f0;
+}
+
+.dark .empty-state{
+  background:#334155;
+}
+
+.dark .empty-state h2{
+  color:white;
+}
+
+.dark .empty-state p{
+  color:#cbd5e1;
+}
+
+.dark .progress-bar{
+  background:#475569;
+}
+
+/* ANIMATION */
+
 @keyframes fade{
 
   from{
@@ -306,6 +359,8 @@ body{
   }
 
 }
+
+/* RESPONSIVE */
 
 @media(max-width:768px){
 
